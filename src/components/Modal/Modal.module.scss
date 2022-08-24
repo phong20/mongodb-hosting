@@ -1,0 +1,78 @@
+.modal-create {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1080;
+    background-color: var(--dark-alpha-80);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    & > .modal-container {
+        background-color: var(--primary-bg);
+        border-radius: 8px;
+        max-height: 100%;
+        display: flex;
+        position: fixed;
+        z-index: 2000;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        & > .modal-content {
+            width: 70vw;
+            max-width: 600px;
+            padding-bottom: 20px;
+            & > .close-btn {
+                position: absolute;
+                top: 15px;
+                right: 15px;
+                margin: 0;
+                & i {
+                    padding: 5px;
+                    border-radius: 50%;
+                    font-size: 24px;
+                }
+            }
+            & > .title {
+                font-size: 24px;
+                padding: 20px 30px;
+                margin: 0;
+                color: var(--text-primary);
+            }
+        }
+        & > .container {
+            max-height: 50vh;
+            min-height: 370px;
+            padding: 0 30px;
+            & > .create-info {
+                width: 500px;
+            }
+            & > .modal-action {
+                position: absolute;
+                bottom: 20px;
+                right: 20px;
+                & > .action-btn {
+                    color: var(--white);
+                    font-weight: 500;
+                    padding: 10px;
+                    border-radius: 5px;
+                    margin-right: 10px;
+                }
+                & > .cancel-btn {
+                    background-color: rgba(0, 0, 0, 0.3);
+                    border-color: hsla(0, 0%, 100%, 0.5);
+                    border: 1px solid var(--border-primary);
+                }
+                & > .create-btn {
+                    background-color: var(--purple-primary);
+                    border-color: var(--purple-primary);
+                    &.disable {
+                        opacity: 0.4;
+                        cursor: not-allowed;
+                    }
+                }
+            }
+        }
+    }
+}

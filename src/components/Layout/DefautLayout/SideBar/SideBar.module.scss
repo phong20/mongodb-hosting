@@ -1,0 +1,118 @@
+.wapper {
+    position: relative;
+    z-index: 100;
+    width: 240px;
+    background-color: var(--sidebar-bg);
+    height: 100%;
+    padding-top: 70px;
+    padding-bottom: 54px;
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.mongodb-logo {
+    width: 150px;
+    height: 70px;
+    position: fixed;
+    top: 0;
+    display: flex;
+    align-items: center;
+    &:hover {
+        filter: brightness(0.9);
+        cursor: pointer;
+    }
+}
+.seprator {
+    position: relative;
+    height: 1px;
+    &:after {
+        content: '';
+        border-top: 1px solid var(--border-primary);
+        position: absolute;
+        left: 25px;
+        right: 25px;
+        top: 0;
+    }
+}
+.info-nav {
+    padding: 15px 8px;
+    border-radius: 8px;
+    margin: 10px 20px;
+    text-align: center;
+    color: var(--white);
+    background-color: var(--purple-primary);
+}
+.info-text {
+    font-size: 12px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+.info-text span {
+    line-height: 2;
+}
+.is-mark {
+    -webkit-mask-image: linear-gradient(180deg, hsla(0, 0%, 100%, 0), hsla(0, 0%, 100%, 0.8) 10%, #fff 25%, #fff);
+}
+.see-more-btn {
+    border-color: var(--white);
+    color: inherit;
+    padding: 6px 35px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.upgrade-banner {
+    padding: 15px 8px;
+    border-radius: 8px;
+    margin: 10px 20px;
+    text-align: center;
+    background-image: linear-gradient(117deg, #5a4be7, #c86dd7 102%);
+}
+.upgrade-text {
+    font-size: 12px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    border-color: #ffdb00;
+    line-height: 1.67;
+    color: var(--white);
+}
+.upgrade-btn {
+    background-color: #ffdb00;
+    border-color: #ffdb00;
+    color: var(--black);
+    display: inline-block;
+    padding: 6px 35px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.create-database i {
+    font-size: 18px;
+    margin-right: 10px;
+    color: var(--text-primary);
+}
+.create-btn {
+    position: fixed;
+    width: 240px;
+    left: 0;
+    font-size: 14px;
+    height: 54px;
+    border-top: 1px solid var(--border-primary);
+    padding: 0 28px;
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    color: var(--text-primary);
+    font-weight: 700;
+    bottom: 0;
+    &:hover {
+        color: var(--text-item-hover);
+        -webkit-filter: brightness(0.9);
+        filter: brightness(0.9);
+    }
+    &:hover i {
+        color: var(--text-item-hover);
+        -webkit-filter: brightness(0.9);
+        filter: brightness(0.9);
+    }
+}

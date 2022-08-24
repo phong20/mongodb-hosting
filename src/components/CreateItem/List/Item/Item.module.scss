@@ -1,0 +1,28 @@
+.item {
+    padding: 20px;
+    background-color: var(--primary-bg);
+    box-shadow: 0 4px 6px 0 rgb(32 33 36 / 28%);
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 15px;
+    color: var(--text-item-hover);
+    & i {
+        opacity: 0;
+        color: black;
+    }
+    &:hover i {
+        opacity: 1;
+    }
+}
+.info {
+    margin-top: 10px;
+    color: black;
+    font-size: 13px;
+    opacity: 0.7;
+    line-height: 2;
+    & span {
+        font-weight: 500;
+    }
+}

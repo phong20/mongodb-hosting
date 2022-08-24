@@ -1,0 +1,47 @@
+.select {
+    position: relative;
+}
+.select-box {
+    width: 200px;
+    position: relative;
+    height: 40px;
+    padding: 12px;
+    border-radius: 5px;
+    background-color: var(--alpha-bg);
+    &.active {
+        background-color: var(--primary-bg);
+        box-shadow: 0 1px 5px 0 rgb(0 0 0 / 20%);
+    }
+}
+.select-item-container {
+    position: absolute;
+    width: 200px;
+    left: 10px;
+    margin-top: 5px;
+    height: auto;
+    border-radius: 5px;
+    z-index: 10;
+    background-color: var(--primary-bg);
+    box-shadow: 0 4px 6px 0 rgb(32 33 36 / 28%);
+    padding: 5px;
+}
+.select-item {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    cursor: pointer;
+    & i {
+        opacity: 0;
+    }
+    &.active {
+        font-weight: 700;
+    }
+    &.active i {
+        opacity: 1;
+        color: green;
+    }
+    &:hover {
+        background-color: var(--alpha-bg);
+    }
+}
