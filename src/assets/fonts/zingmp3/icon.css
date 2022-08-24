@@ -1,0 +1,54 @@
+@font-face {
+    font-family: 'mp3-zing';
+    src: url('./mp3-zing.2a3edced.woff') format('woff');
+}
+[class*=' ic-']:before,
+[class^='ic-']:before,
+[data-icon]:before {
+    font-family: 'mp3-zing' !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    font-feature-settings: normal !important;
+    font-variant: normal !important;
+    text-transform: none !important;
+    speak: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.ic-24-LibraryTab:before {
+    content: '\e906';
+}
+.ic-24-HomeTab:before {
+    content: '\e905';
+}
+.ic-back:before {
+    content: '\25';
+}
+.ic-forward:before {
+    content: '\22';
+}
+.ic-search:before {
+    content: '\e000';
+}
+.ic-trend:before {
+    content: '\37';
+}
+.ic-20-VIP:before {
+    content: '\ea6e';
+}
+.ic-20-VIP-2:before {
+    content: '\ea73';
+}
+.ic-add:before {
+    content: '\62';
+}
+.ic-settings:before {
+    content: '\e001';
+}
+.ic-upload:before {
+    content: '\21';
+}
+.ic-close:before {
+    content: '\6f';
+}
