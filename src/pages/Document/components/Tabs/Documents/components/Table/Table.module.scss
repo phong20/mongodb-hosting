@@ -1,0 +1,57 @@
+.table-container {
+    & > .row {
+        & > .colums {
+            box-shadow: 0 1px 5px 0 rgb(0 0 0 / 20%);
+            & > .row {
+                & > .colums {
+                    & > .row {
+                        position: relative;
+                        & > .colums {
+                            border-right: 1px solid var(--dark-alpha-10);
+                            & > .row {
+                                border-bottom: 1px solid var(--dark-alpha-10);
+                                padding: 10px;
+                                overflow: hidden;
+                                &.title {
+                                    font-weight: 700;
+                                    color: var(--text-item-hover);
+                                }
+                            }
+                            &.id-row {
+                                color: var(--red);
+                            }
+                            &.string {
+                                color: var(--blue);
+                            }
+                            &.no-field {
+                                & > .row {
+                                    background-color: var(--scroll-thumb-bg);
+                                }
+                            }
+                        }
+                        & > .action-container {
+                            position: absolute;
+                            right: 245px;
+                            bottom: 37px;
+                            z-index: 1000;
+                            & > .action-content {
+                                position: fixed;
+                                box-shadow: 0 1px 5px 0 rgb(0 0 0 / 20%);
+                                padding: 5px;
+                                border-radius: 3px;
+                                background-color: #fff;
+                                & > .action-btn {
+                                    padding: 5px;
+                                    background-color: var(--scroll-thumb-bg);
+                                    margin-right: 3px;
+                                    margin-left: 3px;
+                                    border-radius: 3px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

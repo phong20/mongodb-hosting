@@ -1,0 +1,70 @@
+.new-connection {
+    background-color: var(--alpha-bg);
+    border-radius: 10px;
+    padding: 25px;
+}
+.connect-header {
+    align-items: unset !important;
+}
+.favorite-container {
+    cursor: pointer;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    &:hover {
+        background-color: var(--alpha-bg);
+    }
+}
+.favorite {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    border: 1.5px solid black;
+    &__icon {
+        font-size: 20px;
+    }
+}
+.connect-input {
+    width: 100%;
+    cursor: text !important;
+    padding: 40px 15px;
+    border: 0.1px solid black;
+    border-radius: 5px;
+    position: relative;
+    &:focus {
+        border: 3px solid var(--text-item-hover);
+    }
+}
+.connect-input input {
+    position: absolute;
+    width: 100%;
+    font-size: 13px;
+    opacity: 0.8;
+    top: 15px;
+}
+.header-bottom {
+    border-top: 1px solid var(--border-primary);
+}
+.save-btn {
+    padding: 10px;
+    border: 1px solid var(--text-item-hover);
+    border-radius: 5px;
+}
+.save-btn {
+    border: 1px solid var(--text-item-hover);
+    padding: 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+.connect-btn {
+    padding: 10px;
+    background-color: #208324;
+    color: #fff;
+    border-radius: 5px;
+}

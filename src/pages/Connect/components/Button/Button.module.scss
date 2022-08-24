@@ -1,0 +1,9 @@
+.connect-button {
+    padding: 15px 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-weight: 700;
+    &.active {
+        border: 3px solid var(--text-item-hover);
+    }
+}

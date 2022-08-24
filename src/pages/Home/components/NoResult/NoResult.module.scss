@@ -1,0 +1,39 @@
+.noresult-content {
+    display: flex;
+}
+.no-result-container span {
+    line-height: 35px;
+}
+.no-result-icon {
+    margin: auto;
+    display: flex;
+    position: relative;
+    &__icon-brackets {
+        z-index: 1;
+        font-size: 50px;
+    }
+    &__icon-search {
+        position: absolute;
+        font-size: 30px;
+        top: 16px;
+        left: 35px;
+    }
+    &__icon-search::after {
+        display: block;
+        position: absolute;
+        content: '';
+        width: 22px;
+        height: 22px;
+        border-radius: 999px;
+        bottom: 7px;
+        left: 1px;
+        background-color: #61f331;
+    }
+}
+.visit-docs {
+    color: #216dd9;
+    &:hover {
+        color: #216dd9;
+        border-bottom: 1.8px solid #e0e5ec;
+    }
+}

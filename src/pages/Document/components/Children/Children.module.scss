@@ -1,0 +1,33 @@
+.collection-header {
+    font-size: 20px;
+    font-weight: 700;
+    & a {
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--text-item-hover);
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+    & span {
+        color: var(--text-placeholder);
+    }
+}
+.colection-statistics {
+    text-transform: uppercase;
+    color: var(--text-item-hover);
+    margin-left: 20px;
+    & span {
+        font-weight: 500;
+        font-size: 12px;
+    }
+}
+.tippy-title {
+    background-color: var(--text-primary);
+    padding: 7px;
+    & span {
+        line-height: 1.5;
+        font-size: 14px;
+        opacity: 0.6;
+    }
+}

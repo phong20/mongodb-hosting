@@ -1,0 +1,18 @@
+.TLSSSL-container {
+    padding-right: 350px;
+}
+.TLSSSL-btn {
+    padding: 17px 70px;
+    border: 1px solid black;
+    border-radius: 6px;
+    font-weight: 700;
+    &:focus {
+        border: 3px solid var(--text-item-hover);
+    }
+}
+.select-file {
+    padding: 12px 100px;
+    border-radius: 5px;
+    color: var(--white);
+    background-image: linear-gradient(117deg, #5a4be7, #c86dd7 102%);
+}

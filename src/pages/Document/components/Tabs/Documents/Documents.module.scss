@@ -1,0 +1,219 @@
+.document-search {
+    border-radius: 20px;
+    height: 40px;
+    max-width: 680px;
+    background-color: var(--alpha-bg);
+    & input {
+        margin-left: 7px;
+        height: 100%;
+        width: 640px;
+        &::placeholder {
+            font-size: 13px;
+        }
+    }
+    &.is-collapse {
+        border-radius: 20px 20px 0 0;
+        box-shadow: 0 1px 5px 0 rgb(0 0 0 / 20%);
+        background-color: var(--primary-bg);
+        border: 1px solid transparent;
+    }
+    & > .search-btn {
+        background-color: var(--border-box);
+        font-weight: 700;
+        color: #fff;
+        border-radius: 20px;
+        margin-left: 10px;
+        font-size: 12px;
+        padding: 4px 7px;
+        &.error {
+            background-color: var(--red);
+        }
+    }
+    & > .option-btn {
+        background-color: var(--dark-alpha-10);
+        padding: 7px 10px;
+        border-radius: 0 20px 20px 0;
+        font-size: 12px;
+        margin-right: 10px;
+        & i {
+            margin-right: 5px;
+        }
+    }
+}
+.action-btn {
+    margin-left: 10px;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: #fff;
+    & i {
+        color: black;
+        font-weight: 700;
+    }
+    &.find-btn {
+        background-color: var(--blue);
+    }
+    &.reset-btn {
+        background-color: rgba(0, 0, 0, 0.3);
+    }
+    &.disable {
+        opacity: 0.3;
+        cursor: not-allowed;
+    }
+    &.history-btn {
+        background-color: var(--green);
+    }
+    &.menu-btn {
+        background-color: var(--yellow);
+    }
+}
+.action-left {
+    & > .add-data {
+        position: relative;
+        z-index: 100;
+        & > .add-btn {
+            background-color: var(--green);
+            color: #fff;
+            padding: 3px;
+            display: flex;
+            align-items: center;
+            border-radius: 5px;
+            margin-right: 15px;
+            & i {
+                margin-left: 10px;
+                margin-right: 10px;
+            }
+        }
+        & > .add-option {
+            background-color: #fff;
+            box-shadow: 0 1px 5px 0 rgb(0 0 0 / 20%);
+            font-size: 14px;
+            margin-top: 5px;
+            position: absolute;
+            border-radius: 3px;
+            cursor: pointer;
+            & > .option-list {
+                padding: 3px;
+                & > .option-item {
+                    border-radius: 3px;
+                    padding: 4px 6px;
+                    & i {
+                        margin-right: 5px;
+                        color: var(--blue);
+                    }
+                    &:hover {
+                        background-color: var(--alpha-bg);
+                    }
+                }
+            }
+        }
+    }
+    & > .export-btn {
+        padding: 5px 10px;
+        margin-right: 10px;
+        border-radius: 5px;
+        background-color: var(--yellow);
+    }
+}
+.display-data {
+    margin-left: 10px;
+    border-radius: 5px;
+    background-color: var(--alpha-bg);
+    border: 1px solid var(--main-box-shadow);
+    & > .display-btn {
+        padding: 5px 7px;
+        border-right: 1px solid var(--main-box-shadow);
+        &.active {
+            background-color: var(--scroll-thumb-bg);
+            box-shadow: 0 1px 5px 0 rgb(0 0 0 / 20%);
+            transition: all 0.5s;
+        }
+    }
+}
+.main-data {
+    width: 100%;
+    & > .nodata-container {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        & > .content {
+            margin: auto;
+            & > .nodata-animation {
+                width: 350px;
+                height: 350px;
+            }
+            & > .upload-data {
+                padding: 15px 70px;
+                border-radius: 10px;
+                position: relative;
+                overflow: hidden;
+                font-size: 15px;
+                color: #fff;
+                margin-left: 70px;
+                background-color: var(--green);
+                & input {
+                    position: absolute;
+                    top: 0;
+                    right: 0; /* not left, because only the right part of the input seems to
+                                 be clickable in some browser I can't remember */
+                    cursor: pointer;
+                    opacity: 0;
+                    filter: alpha(
+                        opacity=0
+                    ); /* and all the other old opacity stuff you
+                                                 want to support */
+                    font-size: 300px; /* wtf, but apparently the most reliable way to make
+                                         a large part of the input clickable in most browsers */
+                    height: 200px;
+                }
+            }
+        }
+    }
+}
+.editor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1080;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--dark-alpha-80);
+    & > .editor-container {
+        background-color: #fff;
+        color: var(--text-item-hover);
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        // border-radius: 20px;
+        // padding: 20px;
+        .close-btn {
+            position: absolute;
+            right: 15px;
+            top: 15px;
+            font-size: 22px;
+            z-index: 1090;
+        }
+        .action-container {
+            position: absolute;
+            right: 55px;
+            bottom: 8px;
+            z-index: 1090;
+            .action-btn {
+                padding: 10px;
+                margin-right: 5px;
+            }
+            .cancel-btn {
+                background-color: rgba(0, 0, 0, 0.3);
+                border-color: hsla(0deg, 0%, 100%, 0.5);
+                border: 1px solid var(--border-primary);
+            }
+            .insert-btn {
+                background-color: var(--blue);
+            }
+        }
+    }
+}
